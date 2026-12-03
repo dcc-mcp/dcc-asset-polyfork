@@ -44,10 +44,15 @@ that native acceptance or establish fresh provider entitlement.
 ## Source and rights
 
 Original code and instructions are MIT; retain [LICENSE](LICENSE). Polyfork
-models/modules/imagery are not included and retain their
-[custom terms](https://polyfork.dev/licensing). Free access does not mean open
-source or redistribution permission. This project is an independent integration,
-not a claim of provider affiliation.
+models, modules and imagery are not included. The provider states that free
+low-poly mesh files may be used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+or the Polyfork license. CC BY requires appropriate credit, a license link and
+notice of changes; the Polyfork license restricts redistribution of the files.
+Source modules, HD editions, imagery, accompanying text/data and private-kit
+models are not covered by that CC BY option. Check the current
+[provider terms](https://polyfork.dev/licensing) and each selected asset's notice.
+This workflow implements private project caching, not asset redistribution. This
+project is an independent integration, not a claim of provider affiliation.
 
 [Source history](docs/source-history.json) pins the original agent-plugins commit
 and each migrated Git blob. This repository is the single implementation; the

@@ -9,8 +9,11 @@ license: MIT
 This standalone Skill is optional and separate from the canonical four-Skill
 suite. Canonical source: https://github.com/dcc-mcp/dcc-asset-polyfork.
 Using this source does not install an MCP connection or grant asset rights.
-Its original instructions and helper are MIT. Polyfork content keeps its own
-custom terms; public source, free access and readable modules do not mean open source.
+Its original instructions and helper are MIT. The provider states that free
+low-poly mesh files can be used under CC BY 4.0 or the Polyfork license. Source
+modules, HD editions, renders, thumbnails, accompanying text/data and models in
+private kits are not covered by that CC BY option. Readable modules are not
+necessarily open source. Check the selected asset and current provider terms.
 
 ## Select and check rights
 
@@ -37,14 +40,24 @@ Only use knobs declared by that asset's current params_url, within their types a
 ranges. A module variant does not prove the static GLB contains the same variant.
 Do not execute downloaded modules during selection.
 
-Keep assets in an authorized end project, or reference allowed free models at the
-provider's URLs per use. Show Polyfork as the source where users pick its models.
-Do not publish standalone files, mirrored/proxied downloads, asset packs or
-marketplace libraries. Self-hosting/serving others and HD use need the applicable
-rights; a paid seat is not a platform license. Do not batch-download the catalog.
-Do not use Polyfork assets, modules, renders or accompanying text for commercial
-3D-generator training, fine-tuning, evaluation or benchmarks. Do not mix them into
-PoseAtlas generation/scoring datasets. These tasks use no such data pipeline.
+For a selected free low-poly mesh, verify its current notice and choose the
+applicable license. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+permits sharing and adaptation with appropriate credit, a license link and notice
+of changes; obtain the asset's exact `credit` field from its official detail
+response. The helper's `inspect` output does not include that field. Under the
+Polyfork license, the provider restricts redistribution of files and use for a
+commercial 3D asset generator, including training, evaluation and benchmarks.
+Those provider-specific restrictions do not apply to free mesh files used under
+CC BY 4.0. Source modules, HD editions and other excluded content retain their
+own terms; check the exact edition and intended use rather than extrapolating
+from another asset.
+
+This workflow keeps downloaded files in an authorized private end project or
+references allowed free models at the provider's URLs; it does not implement
+asset redistribution or bulk downloading. Show Polyfork as the source where users
+pick its models. Serving content under other terms requires the applicable rights;
+a paid seat is not a platform license. Do not mix these assets into PoseAtlas
+generation/scoring datasets. These tasks use no such data pipeline.
 
 ## Acquire one asset and reuse it
 
