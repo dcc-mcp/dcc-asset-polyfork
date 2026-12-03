@@ -55,5 +55,5 @@ This workflow implements private project caching, not asset redistribution. This
 project is an independent integration, not a claim of provider affiliation.
 
 [Source history](docs/source-history.json) pins the original agent-plugins commit
-and each migrated Git blob. This repository is the single implementation; the
-agent-plugins marketplace only references it.
+and each migrated Git blob. This repository is the canonical standalone
+implementation of the Skill.

@@ -43,6 +43,5 @@ authorized actual asset replaces it; do not copy the placeholder transform.
 ## Independent source boundary
 
 This repository is the canonical implementation of the optional polyfork-assets
-Skill. The agent-plugins marketplace references this source; it does not maintain
-a second copy. See the repository docs/source-history.json for exact source
+Skill. See the repository docs/source-history.json for exact source
 commit and Git blob mapping. No installer or MCP connection is configured here.
