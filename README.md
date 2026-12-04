@@ -2,7 +2,37 @@
 
 Optional, independent `polyfork-assets` Skill for searching and inspecting
 Polyfork assets, acquiring one confirmed public free GLB, and reusing a verified
-project-local cache without another HTTP request. No SDK or MCP installation.
+project-local cache without another HTTP request. No SDK or MCP server installation.
+
+## Install and enable
+
+The standard setup path is the official DCC-MCP CLI. Install the CLI first:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-core/main/scripts/install-cli.sh | sh
+
+# Windows PowerShell
+powershell -c "irm https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-core/main/scripts/install-cli.ps1 | iex"
+```
+
+Verify the control plane, then install this Skill directly from the repository.
+Replace `<dcc>` with the host whose agent should discover it, for example
+`blender`:
+
+```bash
+dcc-mcp-cli doctor
+dcc-mcp-cli marketplace add-repo dcc-mcp/dcc-asset-polyfork@skill --dcc <dcc>
+dcc-mcp-cli reload-skills --dcc-type <dcc>
+```
+
+Use `dcc-mcp-cli marketplace add-repo dcc-mcp/dcc-asset-polyfork --list`
+to inspect the discovered Skill before installation. The helper scripts also
+run from a reviewed checkout without a running DCC host.
+
+The Skill is optional and stays independent of an MCP server connection.
+Installing it does not grant asset rights; read the provider terms before use.
+For local inspection without installation, use a reviewed checkout and the
+list-only discovery command in [Develop](#develop).
 
 ## Use
 
